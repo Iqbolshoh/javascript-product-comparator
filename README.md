@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)
 
-A sleek, dark, glassmorphism **product comparison page** built with plain HTML, CSS and vanilla JavaScript. Three flagship phones sit side by side with their price in so'm and key specs, and one click on **Select** marks your pick as the highlighted card.
+A sleek, dark, glassmorphism **product comparison page** built with plain HTML, CSS and vanilla JavaScript. Three flagship phones sit side by side with their price in söm and key specs, and one click on **Select** marks your pick as the highlighted card.
 
 ## 📑 Table of Contents
 
@@ -21,7 +21,7 @@ A sleek, dark, glassmorphism **product comparison page** built with plain HTML, 
 
 ## ✨ Features
 
-- 🃏 **Comparison cards** for iPhone 15, Samsung S24 and Pixel 8, each with a product image, price in so'm and specs
+- 🃏 **Comparison cards** for iPhone 15, Samsung S24 and Pixel 8, each with a product image, price in söm and specs
 - 📋 **Spec list** per device: rating, battery, storage, camera and chip
 - ⭐ **Best-pick highlight**: the recommended card is enlarged with a green border
 - 🖱 **One-click selection**: the **Select** button moves the highlight to that card and turns into **Selected ✓**
