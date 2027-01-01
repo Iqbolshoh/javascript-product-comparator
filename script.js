@@ -1,9 +1,21 @@
 const cards = document.querySelectorAll(".card");
-const buttons = document.querySelectorAll("button");
 
-buttons.forEach((btn, index) => {
-  btn.addEventListener("click", () => {
+// Sync every card's button with the current highlight.
+function render() {
+  cards.forEach(card => {
+    const btn = card.querySelector("button");
+    const selected = card.classList.contains("highlight");
+    btn.textContent = selected ? "Selected ✓" : "Select";
+    btn.setAttribute("aria-pressed", String(selected));
+  });
+}
+
+cards.forEach(card => {
+  card.querySelector("button").addEventListener("click", () => {
     cards.forEach(c => c.classList.remove("highlight"));
-    cards[index].classList.add("highlight");
+    card.classList.add("highlight");
+    render();
   });
 });
+
+render();

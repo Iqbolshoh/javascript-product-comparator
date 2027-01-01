@@ -5,7 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)
 
-A sleek, dark, glassmorphism **product comparison page** built with plain HTML, CSS and vanilla JavaScript. Three flagship phones sit side by side with their price and key specs, and one click on **Select** marks your pick as the highlighted card.
+A sleek, dark, glassmorphism **product comparison page** built with plain HTML, CSS and vanilla JavaScript. Three flagship phones sit side by side with their price in so'm and key specs, and one click on **Select** marks your pick as the highlighted card.
 
 ## 📑 Table of Contents
 
@@ -21,13 +21,13 @@ A sleek, dark, glassmorphism **product comparison page** built with plain HTML, 
 
 ## ✨ Features
 
-- 🃏 **Comparison cards** for iPhone 15, Samsung S24 and Pixel 8, each with a product image, price and specs
+- 🃏 **Comparison cards** for iPhone 15, Samsung S24 and Pixel 8, each with a product image, price in so'm and specs
 - 📋 **Spec list** per device: rating, battery, storage, camera and chip
 - ⭐ **Best-pick highlight**: the recommended card is enlarged with a green border
-- 🖱 **One-click selection**: the **Select** button moves the highlight to that card
+- 🖱 **One-click selection**: the **Select** button moves the highlight to that card and turns into **Selected ✓**
 - 🎨 **Glassmorphism UI** on a dark radial gradient with a green-to-cyan accent
 - ✨ **Hover effects**: cards lift and glow, images zoom in
-- 📱 **Responsive grid**: three columns on desktop, one column below 900 px
+- 📱 **Responsive grid**: three columns on desktop, one padded column below 900 px
 - 🪶 **Zero dependencies**: no build step, no framework, just three files
 
 ## 📸 Screenshots
@@ -44,7 +44,7 @@ A sleek, dark, glassmorphism **product comparison page** built with plain HTML, 
 
 1. 👀 Open the page and compare the three phones by price and specs.
 2. ⭐ The Samsung S24 card is highlighted as the default pick.
-3. 🖱 Click **Select** on any card to move the highlight to it.
+3. 🖱 Click **Select** on any card to move the highlight to it; its button then reads **Selected ✓**.
 
 ## 🚀 Getting Started
 
@@ -78,7 +78,7 @@ javascript-product-comparator/
 
 - 🧱 **HTML5** for the semantic markup
 - 🎨 **CSS3** with Grid, gradients, `backdrop-filter` and transitions
-- ⚡ **Vanilla JavaScript** for DOM events
+- ⚡ **Vanilla JavaScript** for DOM events and `aria-pressed` button state
 - 🔤 **Inter** font from Google Fonts
 
 ## 🤝 Contributing

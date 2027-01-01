@@ -14,6 +14,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
+  padding: 40px 0;
 }
 
 .container {
@@ -112,10 +113,25 @@ button:hover {
   transform: scale(1.05);
 }
 
+.highlight:hover {
+  transform: translateY(-10px) scale(1.05);
+}
+
 /* RESPONSIVE */
 @media (max-width: 900px) {
+  body {
+    padding: 24px 0;
+  }
+
   .grid {
     grid-template-columns: 1fr;
+  }
+
+  /* A scaled card would touch the screen edges in a single column */
+  .highlight,
+  .highlight:hover,
+  .card:hover {
+    transform: none;
   }
 }
 .card img {
